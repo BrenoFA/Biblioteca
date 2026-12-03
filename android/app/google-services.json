@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "818131035985",
+    "project_id": "biblioteca-app-2026",
+    "storage_bucket": "biblioteca-app-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:818131035985:android:8254ebc1855e0dd1b59570",
+        "android_client_info": {
+          "package_name": "br.edu.ifro.ariquemes.proxima_pagina"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGhTXGWN8prvigNvaV7VI1kuzOq1ilDPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

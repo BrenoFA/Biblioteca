@@ -1,0 +1,27 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Cada usuário autenticado só pode ler, criar, editar e excluir
+    // os livros vinculados ao seu próprio UID em users/{uid}/books/{bookId}.
+    match /users/{userId}/books/{bookId} {
+      allow read, delete: if request.auth != null && request.auth.uid == userId;
+
+      allow create, update: if request.auth != null
+        && request.auth.uid == userId
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.workKey is string
+        && request.resource.data.workKey.size() > 0
+        && request.resource.data.title is string
+        && request.resource.data.title.size() > 0
+        && request.resource.data.note is string
+        && request.resource.data.note.size() > 0
+        && request.resource.data.status in ['Para ler', 'Lido'];
+    }
+
+    // Bloqueia qualquer outro acesso fora da coleção do próprio usuário.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

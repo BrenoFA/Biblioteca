@@ -1,0 +1,25 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "biblioteca-app-2026",
+          "appId": "1:818131035985:android:8254ebc1855e0dd1b59570",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "biblioteca-app-2026",
+          "configurations": {
+            "android": "1:818131035985:android:8254ebc1855e0dd1b59570",
+            "web": "1:818131035985:web:c38cc785e4d2001cb59570"
+          }
+        }
+      }
+    }
+  }
+}
