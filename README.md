@@ -6,6 +6,14 @@ O **Próxima Página** permite pesquisar livros reais na API pública da **Open 
 
 ---
 
+## Vídeo de Demonstração
+
+Assista à apresentação e explicação do código e do aplicativo em funcionamento:
+
+- [Assistir ao vídeo no YouTube](https://youtu.be/2B0BWUoyR_w)
+
+---
+
 ## Funcionalidades
 
 - **Autenticação (`Firebase Auth`)**: cadastro com nome, e-mail e senha, login, logout com confirmação e proteção da estante pessoal apenas para usuários autenticados.
